@@ -1,5 +1,9 @@
 ## Unreleased
 
+## 1.0.1
+
+- Changed the name to `Trigger Animations Trove`
+
 ## 1.0.0
 
 _Initial release_
