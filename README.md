@@ -1,6 +1,6 @@
 ![module_banner](https://github.com/ChasarooniZ/pf2e-usage-updater/assets/79132112/3b2a4f8c-7ba1-4647-b073-d8ecac9d93a6)
 
-<img width="2535" height="688" alt="trigger-animation-trove-logo-2" src="https://github.com/user-attachments/assets/c8c91976-b120-4741-a931-c51e0068bc17" />
+<img width="2535" height="688" alt="trigger-animation-trove-logo-3" src="https://github.com/user-attachments/assets/512665fe-1109-4715-821e-64ebc8bdf184" />
 
 ![](https://img.shields.io/badge/Foundry-v14-informational)
 ![All Downloads](https://img.shields.io/github/downloads/ChasarooniZ/pf2e-trigger-animations-collection/total?color=5e0000&label=All%20Downloads)
