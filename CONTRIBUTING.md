@@ -22,9 +22,9 @@ _[Use Me to convert "Export Triggers" to individual files for a PR](https://chas
 
 - **Sound**
   - If a sound is somewhere on the canavs apply the `troveSound` `preset` to each sound in an `Animation Trigger`
-  - `Sound` node should have the name filled with the item or animation `name` or `slug`
+  - `Sound` node should have the item linked
 - **Effect**
-  - `origin` and `name` should be filled with the item or animation `name` or `slug` and the item `uuid` respectfully (unless it makes more sense for it to be a token's etc.)
+  - `Effect` node should have the item linked
   - `EZ X` nodes are fine to use
 
 ## Animation Submission Guidelines
