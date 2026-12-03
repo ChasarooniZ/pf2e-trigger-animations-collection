@@ -1,0 +1,317 @@
+{
+  "name": "Blur",
+  "folder": "Spells",
+  "priority": 0,
+  "description": "<p>Created by @Chasarooni</p>",
+  "nodes": [
+    {
+      "id": "4wIADpEsXqRFBVZp",
+      "position": {
+        "x": 400,
+        "y": 200
+      },
+      "type": "animation-event",
+      "inputs": {
+        "name": {
+          "value": "spell:blur"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "sSgHgVFt4NPR9SXj:ins:in"
+        }
+      }
+    },
+    {
+      "type": "execute-animation",
+      "position": {
+        "x": 677,
+        "y": 205
+      },
+      "id": "sSgHgVFt4NPR9SXj",
+      "inputs": {
+        "name": {
+          "value": "spell:cast"
+        },
+        "actor": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:actor"
+        },
+        "sources": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:sources"
+        },
+        "item": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:item"
+        },
+        "options": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:options"
+        },
+        "await": {
+          "value": true
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "jWOF69VSSFZU4oi3:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:sources"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 873,
+        "y": 124
+      },
+      "id": "puFkjAqRKBkL9CDz"
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:item"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 881,
+        "y": 162
+      },
+      "id": "6nHK8t0j4kdUFi05"
+    },
+    {
+      "type": "play",
+      "position": {
+        "x": 2800.923076923077,
+        "y": 174.16666666666663
+      },
+      "id": "DF7jgZEaT5rix3NS",
+      "inputs": {
+        "local": {
+          "value": true
+        }
+      }
+    },
+    {
+      "type": "ez-effect",
+      "position": {
+        "x": 1052.923076923077,
+        "y": 174.5
+      },
+      "id": "jWOF69VSSFZU4oi3",
+      "inputs": {
+        "target": {
+          "connection": "puFkjAqRKBkL9CDz:outputs:entry"
+        },
+        "item": {
+          "connection": "6nHK8t0j4kdUFi05:outputs:entry"
+        },
+        "persist": {
+          "value": false
+        },
+        "fadeIn": {
+          "value": 1000
+        },
+        "fadeOut": {
+          "value": 1500
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "UkP51kcMGDpYVyqd:ins:in"
+        }
+      }
+    },
+    {
+      "type": "content",
+      "state": "copySprite",
+      "inputs": {
+        "effect": {
+          "connection": "jWOF69VSSFZU4oi3:outputs:effect"
+        },
+        "from": {
+          "connection": "XMwmcWdP3zcxKIUq:outputs:entry"
+        }
+      },
+      "position": {
+        "x": 1327,
+        "y": 181.14999999999998
+      },
+      "id": "UkP51kcMGDpYVyqd",
+      "outs": {
+        "out": {
+          "connection": "jXxDFgkm8JgoOhWg:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:sources"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 1195,
+        "y": 134
+      },
+      "id": "XMwmcWdP3zcxKIUq"
+    },
+    {
+      "type": "style",
+      "inputs": {
+        "filterType": {
+          "value": "Blur"
+        },
+        "filterData": {
+          "value": "{\n  \"strength\": 8,\n  \"blur\": 2,\n  \"quality\": 3\n}"
+        },
+        "effect": {
+          "connection": "jXxDFgkm8JgoOhWg:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1794,
+        "y": 183.25
+      },
+      "id": "3CMO59I6q46ocShS",
+      "outs": {
+        "out": {
+          "connection": "AYDoKqNqIjSWOTid:ins:in"
+        }
+      }
+    },
+    {
+      "type": "timing",
+      "position": {
+        "x": 2021.923076923077,
+        "y": 182.39999999999998
+      },
+      "id": "AYDoKqNqIjSWOTid",
+      "inputs": {
+        "duration": {
+          "value": 4000
+        },
+        "effect": {
+          "connection": "3CMO59I6q46ocShS:outputs:effect"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "z3WeCQkD6GGSeqfv:ins:in"
+        }
+      }
+    },
+    {
+      "type": "scale",
+      "state": "object",
+      "inputs": {
+        "effect": {
+          "connection": "UkP51kcMGDpYVyqd:outputs:effect"
+        },
+        "considerTokenScale": {
+          "value": true
+        }
+      },
+      "position": {
+        "x": 1559,
+        "y": 180.14999999999998
+      },
+      "id": "jXxDFgkm8JgoOhWg",
+      "outs": {
+        "out": {
+          "connection": "3CMO59I6q46ocShS:ins:in"
+        }
+      }
+    },
+    {
+      "type": "ez-sound",
+      "position": {
+        "x": 2262.923076923077,
+        "y": 175.5
+      },
+      "id": "z3WeCQkD6GGSeqfv",
+      "inputs": {
+        "location": {
+          "connection": "zj99uacgrZxMEHYS:outputs:entry"
+        },
+        "item": {
+          "connection": "e3TeSBPH9wKezF9r:outputs:entry"
+        },
+        "file": {
+          "value": "ggg-sfx.magic.air.surge.wind.01"
+        },
+        "volume": {
+          "value": 0.5
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "Yba9pd8NPK3w9Dwh:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:item"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 2131,
+        "y": 139
+      },
+      "id": "e3TeSBPH9wKezF9r"
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "4wIADpEsXqRFBVZp:outputs:sources"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 2120,
+        "y": 99
+      },
+      "id": "zj99uacgrZxMEHYS"
+    },
+    {
+      "type": "snd-flow",
+      "inputs": {
+        "sound": {
+          "connection": "z3WeCQkD6GGSeqfv:outputs:sound"
+        },
+        "preset": {
+          "value": "troveSound"
+        }
+      },
+      "position": {
+        "x": 2540,
+        "y": 176.25
+      },
+      "id": "Yba9pd8NPK3w9Dwh",
+      "outs": {
+        "out": {
+          "connection": "DF7jgZEaT5rix3NS:ins:in"
+        }
+      }
+    }
+  ],
+  "id": "jAvpYRVaxsSgRa0y",
+  "variables": {
+    "4wIADpEsXqRFBVZp:outputs:sources": {
+      "isArray": true,
+      "label": "Sources",
+      "type": "target"
+    },
+    "4wIADpEsXqRFBVZp:outputs:item": {
+      "isArray": false,
+      "label": "Item",
+      "type": "item"
+    }
+  }
+}

@@ -43,8 +43,8 @@
     {
       "type": "execute-animation",
       "position": {
-        "x": 1772.2499999999998,
-        "y": 205.25
+        "x": 1492.2499999999998,
+        "y": 190.25
       },
       "id": "5rxwWUI3s4DYirVB",
       "custom": {
@@ -101,8 +101,8 @@
     {
       "type": "format-text",
       "position": {
-        "x": 1296.7067948867582,
-        "y": 213.00735547283603
+        "x": 1112.7067948867582,
+        "y": 211.00735547283603
       },
       "id": "kZwUhq5O0rWeJQYk",
       "custom": {
@@ -141,12 +141,19 @@
             "label": "e",
             "slug": "variable",
             "type": "text"
+          },
+          "D0Tdag4lWrtBvz8r": {
+            "id": "D0Tdag4lWrtBvz8r",
+            "input": "f",
+            "label": "f",
+            "slug": "variable",
+            "type": "text"
           }
         }
       },
       "inputs": {
         "plain": {
-          "value": "@d:@a, @d:@b, @d:@c, @d:@e"
+          "value": "@d:@a, @d:@f, @d:@b, @d:@c, @d:@e"
         },
         "GlX9MkjYhY7mVwUt": {
           "value": "trove-attack"
@@ -162,6 +169,9 @@
         },
         "Cz4od6K2fcjZimH8": {
           "connection": "Dgsjbu22A3ZFjr1n:outputs:qSiHTLfq5PVuMZXj"
+        },
+        "D0Tdag4lWrtBvz8r": {
+          "connection": "Dgsjbu22A3ZFjr1n:outputs:YehOI7jaXLGLthuJ"
         }
       },
       "outs": {
@@ -197,8 +207,8 @@
     {
       "type": "execute-script",
       "position": {
-        "x": 769,
-        "y": 195
+        "x": 816,
+        "y": 199
       },
       "id": "Dgsjbu22A3ZFjr1n",
       "custom": {
@@ -216,6 +226,13 @@
             "slug": "input",
             "isArray": false,
             "type": "target"
+          },
+          "eJcqGrKe2mMpKjvE": {
+            "id": "eJcqGrKe2mMpKjvE",
+            "label": "Options",
+            "slug": "input",
+            "isArray": true,
+            "type": "text"
           }
         },
         "outputs": {
@@ -253,18 +270,28 @@
             "slug": "output",
             "isArray": false,
             "type": "text"
+          },
+          "YehOI7jaXLGLthuJ": {
+            "id": "YehOI7jaXLGLthuJ",
+            "label": "RO Slug",
+            "slug": "output",
+            "isArray": false,
+            "type": "text"
           }
         }
       },
       "inputs": {
         "script": {
-          "value": "/**\n * @param {unknown[]} inputs\n * @returns {boolean} to break out current process\n * @returns {{type: EntryType; value: unknown}[]}\n *\n * @example\n * const x = inputs[0];\n * const y = inputs[1];\n * return [{type: \"number\", value: x + y}];\n */\nconst item = inputs[0];\nconst source = inputs[1];\nconst actor = source?.actor;\nlet value = item;\nif (item?.type && item?.type !== \"strike\" && actor) {\n  if (item?.linkedWeapon) {\n    value = item.linkedWeapon\n  } else {\n    const strike = actor?.system?.actions?.find(a => a?.item?.rule?.item?.slug === item?.slug);\n    if (strike?.item) {\n      value = strike?.item;\n    }\n  }\n}\n\n// Handle NPC strike\nconst slug = value?.slug ||  game?.pf2e?.system?.sluggify(value.name);\nconst group = value?.system?.group ?? value?.group ?? value?.type;\nconst base = value?.system?.baseItem ?? value?.baseType;\nconst uuid = value?.uuid;\n\n\nreturn [{type: \"item\", value: value}, {type: \"text\", value: slug}, {type: \"text\", value: group}, {type: \"text\", value: base}, {type: \"text\", value: uuid}];"
+          "value": "/**\n * @param {unknown[]} inputs\n * @returns {boolean} to break out current process\n * @returns {{type: EntryType; value: unknown}[]}\n *\n * @example\n * const x = inputs[0];\n * const y = inputs[1];\n * return [{type: \"number\", value: x + y}];\n */\nconst item = inputs[0];\nconst source = inputs[1];\nconst actor = source?.actor;\nconst rollOptionSlug= inputs[2].find(ro => ro.startsWith(\"item:slug:\"))?.substring(10)\nlet value = item;\nif (item?.type && item?.type !== \"strike\" && actor) {\n  if (item?.linkedWeapon) {\n    value = item.linkedWeapon\n  } else {\n    const strike = actor?.system?.actions?.find(a => a?.item?.rule?.item?.slug === item?.slug);\n    if (strike?.item) {\n      value = strike?.item;\n    }\n  }\n}\n\n// Handle NPC strike\nconst slug = value?.slug ||  game?.pf2e?.system?.sluggify(value.name);\nconst group = value?.system?.group ?? value?.group ?? value?.type;\nconst base = value?.system?.baseItem ?? value?.baseType;\nconst uuid = value?.uuid;\n\n\nreturn [{type: \"item\", value: value}, {type: \"text\", value: slug}, {type: \"text\", value: group}, {type: \"text\", value: base}, {type: \"text\", value: uuid}, {type: \"text\", value: rollOptionSlug}];"
         },
         "I1VCbaVNmjwS6o68": {
           "connection": "5Yy2lI6uhThGLmVb:outputs:item"
         },
         "9B9zD9txRIAdfnRh": {
           "connection": "5Yy2lI6uhThGLmVb:outputs:sources"
+        },
+        "eJcqGrKe2mMpKjvE": {
+          "connection": "5Yy2lI6uhThGLmVb:outputs:options"
         }
       },
       "outs": {
@@ -331,7 +358,7 @@
       },
       "outs": {
         "out": {
-          "connection": "VzAKIgRYxAHHMhcX:ins:in"
+          "connection": "nFXkggoXBJocEd9k:ins:in"
         }
       }
     },
@@ -460,7 +487,36 @@
           "connection": "luQNXLjfCcy1dp1X:ins:in"
         }
       }
+    },
+    {
+      "type": "console-log",
+      "position": {
+        "x": 1252.9567948867584,
+        "y": -358.992644527164
+      },
+      "id": "nFXkggoXBJocEd9k",
+      "custom": {
+        "inputs": {
+          "XeLBbV5yqvh8wOTN": {
+            "id": "XeLBbV5yqvh8wOTN",
+            "isArray": false,
+            "label": "Formatted",
+            "slug": "input",
+            "type": "text"
+          }
+        }
+      },
+      "inputs": {
+        "XeLBbV5yqvh8wOTN": {
+          "connection": "RC7BXy8SqkcQJBOT:outputs:result"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "VzAKIgRYxAHHMhcX:ins:in"
+        }
+      }
     }
   ],
-  "id": "Bmw7ZDblRcBkFJoP"
+  "id": "KlN1gwp9NN7DSxmW"
 }

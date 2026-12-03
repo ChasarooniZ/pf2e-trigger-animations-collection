@@ -214,6 +214,7 @@
 #### 2nd Rank Spells
 
 - Blazing Bolt 🔊🆓 (✍🏼 @Chasarooni)
+- Blur 🔊🆓✅ (✍🏼 @Chasarooni)
 - Darkness 🔊🆓✅ (✍🏼 @Suldrun45)
 - Entangling Vine 🔊🆓✅ (✍🏼 @Suldrun45)
 - Laughing Fit 🔊🆓✅ (✍🏼 @Chasarooni)
@@ -270,6 +271,7 @@
 ### Basic Actions
 
 - Grapple 🔊🆓✅ (✍🏼 @Chasarooni)
+- Identify Magic 🔊🆓✅ (✍🏼 @Chasarooni)
 - Raise a Shield 🔇🆓✅ (✍🏼 @Chasarooni)
 - Recall Knowledge 🔊🆓✅ (✍🏼 @Chasarooni)
 - Shove 🔊🆓✅ (✍🏼 @Chasarooni)
@@ -339,6 +341,7 @@
 ##### Barbarian
 
 - Renewed Vigor 🔊🆓✅ (✍🏼 @Chasarooni)
+- Share Rage 🔊🆓✅ (✍🏼 @Chasarooni)
 
 ##### Fighter
 

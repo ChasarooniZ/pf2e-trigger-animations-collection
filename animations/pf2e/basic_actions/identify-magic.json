@@ -1,0 +1,636 @@
+{
+  "id": "ZMIL56jdqhOX8Fog",
+  "name": "Identify Magic",
+  "folder": "Gamemaster",
+  "priority": 0,
+  "description": "<p>Created by @Chasarooni</p>",
+  "nodes": [
+    {
+      "id": "aY3joPxrxqmDsndy",
+      "position": {
+        "x": -575.25,
+        "y": 207.03571428571365
+      },
+      "type": "animation-event",
+      "inputs": {
+        "name": {
+          "value": "action:identify-magic"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "fEDJrT4YevKG3fI8:ins:in"
+        }
+      }
+    },
+    {
+      "type": "snd-flow",
+      "inputs": {
+        "preset": {
+          "value": "troveSound"
+        },
+        "sound": {
+          "connection": "xzjzNbTdcd2jw69l:outputs:sound"
+        }
+      },
+      "position": {
+        "x": 2267.0119047619046,
+        "y": 210.99999999999977
+      },
+      "id": "j3FmF1W50oVhZxHS",
+      "outs": {
+        "out": {
+          "connection": "4Pd4aAJO1Wki0Ns2:ins:in"
+        }
+      }
+    },
+    {
+      "type": "play",
+      "position": {
+        "x": 2552,
+        "y": 217.16666666666652
+      },
+      "id": "4Pd4aAJO1Wki0Ns2",
+      "inputs": {
+        "local": {
+          "value": true
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "aY3joPxrxqmDsndy:outputs:sources"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 1841.1904761904761,
+        "y": 126.9285714285711
+      },
+      "id": "dAiRpTcDpjnCc7DY"
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.yellow"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1140.541208791208,
+        "y": 1053.3571428571431
+      },
+      "id": "HNsBfwZOvmr3RXCQ",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "module-enabled",
+      "position": {
+        "x": 737.4801587301596,
+        "y": 1227.4404761904775
+      },
+      "id": "I2BeuQxl1Pf330zr",
+      "inputs": {
+        "module": {
+          "value": "jb2a_patreon"
+        }
+      },
+      "outs": {
+        "false": {
+          "connection": "Iq5VQxboD22uGAiy:ins:in"
+        },
+        "true": {
+          "connection": "HNsBfwZOvmr3RXCQ:ins:in"
+        }
+      }
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.blue"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1035.4816849816852,
+        "y": 1239.821428571429
+      },
+      "id": "Iq5VQxboD22uGAiy",
+      "outs": {
+        "out": {
+          "connection": "elsHB3f9zB8k8qX0:ins:in"
+        }
+      }
+    },
+    {
+      "type": "ez-effect",
+      "position": {
+        "x": -62.39285714285711,
+        "y": 205.8928571428571
+      },
+      "id": "6jxJ5IO9T4poBSjq",
+      "inputs": {
+        "target": {
+          "connection": "aY3joPxrxqmDsndy:outputs:sources"
+        },
+        "scale": {
+          "value": 1.5
+        },
+        "item": {
+          "connection": "5613PJjDZgr6RA1M:outputs:entry"
+        },
+        "persist": {
+          "value": false
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "NbB581rIzdTMJr75:ins:in"
+        }
+      }
+    },
+    {
+      "type": "ez-sound",
+      "position": {
+        "x": 1990.166666666667,
+        "y": 212.16666666666669
+      },
+      "id": "xzjzNbTdcd2jw69l",
+      "inputs": {
+        "file": {
+          "value": "ggg-sfx.magic.occult.buff.general.01.03"
+        },
+        "location": {
+          "connection": "dAiRpTcDpjnCc7DY:outputs:entry"
+        },
+        "item": {
+          "connection": "S6qZfYxlHxGXwqfk:outputs:entry"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "j3FmF1W50oVhZxHS:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "aY3joPxrxqmDsndy:outputs:item"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": -184.08333333333303,
+        "y": 395.6666666666667
+      },
+      "id": "5613PJjDZgr6RA1M"
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "aY3joPxrxqmDsndy:outputs:item"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 1849.166666666667,
+        "y": 165.66666666666674
+      },
+      "id": "S6qZfYxlHxGXwqfk"
+    },
+    {
+      "type": "timing",
+      "state": "milliseconds",
+      "inputs": {
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        },
+        "playbackRate": {
+          "value": 3
+        }
+      },
+      "position": {
+        "x": 1744.642857142857,
+        "y": 215.0428571428571
+      },
+      "id": "Il1huRma56Nbfd9B",
+      "outs": {
+        "out": {
+          "connection": "xzjzNbTdcd2jw69l:ins:in"
+        }
+      }
+    },
+    {
+      "type": "execute-script",
+      "custom": {
+        "inputs": {
+          "OfRNohFAXx7w7iIC": {
+            "id": "OfRNohFAXx7w7iIC",
+            "label": "Options",
+            "slug": "input",
+            "isArray": true,
+            "type": "text"
+          }
+        },
+        "outputs": {
+          "6ThRUOhEjHw5j3uY": {
+            "id": "6ThRUOhEjHw5j3uY",
+            "label": "Skill",
+            "slug": "output",
+            "isArray": false,
+            "type": "text"
+          }
+        }
+      },
+      "position": {
+        "x": -333.3269230769231,
+        "y": 207.14999999999998
+      },
+      "id": "fEDJrT4YevKG3fI8",
+      "inputs": {
+        "script": {
+          "value": "/**\n * @param {unknown[]} inputs\n * @returns {boolean} to break out current process\n * @returns {{type: EntryType; value: unknown}[]}\n *\n * @example\n * const x = inputs[0];\n * const y = inputs[1];\n * return [{type: \"number\", value: x + y}];\n */\nconst options = inputs[0];\nconst skill = options?.find(o => o.startsWith('action:identify-magic:'))?.substring(22)\n\nreturn [{type: \"text\",  value: skill || \"arcana\"}];"
+        },
+        "OfRNohFAXx7w7iIC": {
+          "connection": "aY3joPxrxqmDsndy:outputs:options"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "6jxJ5IO9T4poBSjq:ins:in"
+        }
+      }
+    },
+    {
+      "type": "list-value",
+      "position": {
+        "x": -29.464285714285552,
+        "y": 131.14285714285717
+      },
+      "id": "zNxApZNtYpITLZcc",
+      "inputs": {
+        "entry": {
+          "value": "arcana,nature,occultism,religion"
+        }
+      }
+    },
+    {
+      "type": "list-contains",
+      "position": {
+        "x": 318.45879120879147,
+        "y": 223.29285714285732
+      },
+      "id": "NbB581rIzdTMJr75",
+      "inputs": {
+        "list": {
+          "connection": "zNxApZNtYpITLZcc:outputs:list"
+        },
+        "entry": {
+          "connection": "vJY2f2N9NsbBXRtt:outputs:entry"
+        }
+      },
+      "outs": {
+        "true": {
+          "connection": "oWcaEUQaqxf2aKNk:ins:in"
+        },
+        "false": {
+          "connection": "A9Vw4tvcdxYtD1QW:ins:in"
+        }
+      }
+    },
+    {
+      "type": "split-text",
+      "custom": {
+        "outs": {
+          "X0qs1LP9o7my1HlT": {
+            "id": "X0qs1LP9o7my1HlT",
+            "input": "arcana",
+            "label": "arcana",
+            "slug": "value"
+          },
+          "c9jsuhrzdVpkarZX": {
+            "id": "c9jsuhrzdVpkarZX",
+            "input": "nature",
+            "label": "nature",
+            "slug": "value"
+          },
+          "quc4OGq0gSgWkpML": {
+            "id": "quc4OGq0gSgWkpML",
+            "input": "occultism",
+            "label": "occultism",
+            "slug": "value"
+          },
+          "WqWstFJKUOsN5mGw": {
+            "id": "WqWstFJKUOsN5mGw",
+            "input": "religion",
+            "label": "religion",
+            "slug": "value"
+          }
+        }
+      },
+      "position": {
+        "x": 316.42307692307753,
+        "y": 348.9357142857148
+      },
+      "id": "oWcaEUQaqxf2aKNk",
+      "inputs": {
+        "input": {
+          "connection": "h8TcAH93Ko69M1kZ:outputs:entry"
+        }
+      },
+      "outs": {
+        "X0qs1LP9o7my1HlT": {
+          "connection": "A9Vw4tvcdxYtD1QW:ins:in"
+        },
+        "WqWstFJKUOsN5mGw": {
+          "connection": "I2BeuQxl1Pf330zr:ins:in"
+        },
+        "quc4OGq0gSgWkpML": {
+          "connection": "adWFlcWE7o95j1jB:ins:in"
+        },
+        "c9jsuhrzdVpkarZX": {
+          "connection": "EWbexwi24BKkjgfJ:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "fEDJrT4YevKG3fI8:outputs:6ThRUOhEjHw5j3uY"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 211.50000000000045,
+        "y": 297.7857142857144
+      },
+      "id": "vJY2f2N9NsbBXRtt"
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "fEDJrT4YevKG3fI8:outputs:6ThRUOhEjHw5j3uY"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 205.50000000000057,
+        "y": 400.78571428571485
+      },
+      "id": "h8TcAH93Ko69M1kZ"
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.blue"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 844.9340659340642,
+        "y": 36.03571428571354
+      },
+      "id": "A9Vw4tvcdxYtD1QW",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "style",
+      "inputs": {
+        "effect": {
+          "connection": "Iq5VQxboD22uGAiy:outputs:effect"
+        },
+        "filterType": {
+          "value": "ColorMatrix"
+        },
+        "filterData": {
+          "value": "{\n  \"hue\": -145\n}"
+        }
+      },
+      "position": {
+        "x": 1254.3928571428573,
+        "y": 1236.5357142857151
+      },
+      "id": "elsHB3f9zB8k8qX0",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.green"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1100.541208791208,
+        "y": 163.35714285714283
+      },
+      "id": "ytFOrwhTd0GWFvcl",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "module-enabled",
+      "position": {
+        "x": 697.4801587301596,
+        "y": 337.4404761904772
+      },
+      "id": "EWbexwi24BKkjgfJ",
+      "inputs": {
+        "module": {
+          "value": "jb2a_patreon"
+        }
+      },
+      "outs": {
+        "false": {
+          "connection": "jTK1OiB20ZFIfU8a:ins:in"
+        },
+        "true": {
+          "connection": "ytFOrwhTd0GWFvcl:ins:in"
+        }
+      }
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.blue"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 995.4816849816851,
+        "y": 349.8214285714286
+      },
+      "id": "jTK1OiB20ZFIfU8a",
+      "outs": {
+        "out": {
+          "connection": "5MR2xTaAmVN5923U:ins:in"
+        }
+      }
+    },
+    {
+      "type": "style",
+      "inputs": {
+        "effect": {
+          "connection": "jTK1OiB20ZFIfU8a:outputs:effect"
+        },
+        "filterType": {
+          "value": "ColorMatrix"
+        },
+        "filterData": {
+          "value": "{\n  \"hue\": -85\n}"
+        }
+      },
+      "position": {
+        "x": 1214.3928571428573,
+        "y": 346.53571428571485
+      },
+      "id": "5MR2xTaAmVN5923U",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.purple"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1124.2912087912086,
+        "y": 623.3571428571429
+      },
+      "id": "tYaG5NCHBX866u2o",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    },
+    {
+      "type": "module-enabled",
+      "position": {
+        "x": 721.23015873016,
+        "y": 797.4404761904773
+      },
+      "id": "adWFlcWE7o95j1jB",
+      "inputs": {
+        "module": {
+          "value": "jb2a_patreon"
+        }
+      },
+      "outs": {
+        "false": {
+          "connection": "OqN55sdmHigveqmT:ins:in"
+        },
+        "true": {
+          "connection": "tYaG5NCHBX866u2o:ins:in"
+        }
+      }
+    },
+    {
+      "type": "file",
+      "inputs": {
+        "file": {
+          "value": "jb2a.energy_field.02.below.blue"
+        },
+        "effect": {
+          "connection": "6jxJ5IO9T4poBSjq:outputs:effect"
+        }
+      },
+      "position": {
+        "x": 1019.2316849816858,
+        "y": 809.8214285714287
+      },
+      "id": "OqN55sdmHigveqmT",
+      "outs": {
+        "out": {
+          "connection": "t79wwY9ngzWwj8F0:ins:in"
+        }
+      }
+    },
+    {
+      "type": "style",
+      "inputs": {
+        "effect": {
+          "connection": "OqN55sdmHigveqmT:outputs:effect"
+        },
+        "filterType": {
+          "value": "ColorMatrix"
+        },
+        "filterData": {
+          "value": "{\n  \"hue\": -60\n}"
+        }
+      },
+      "position": {
+        "x": 1238.1428571428578,
+        "y": 806.5357142857149
+      },
+      "id": "t79wwY9ngzWwj8F0",
+      "outs": {
+        "out": {
+          "connection": "Il1huRma56Nbfd9B:ins:in"
+        }
+      }
+    }
+  ],
+  "variables": {
+    "aY3joPxrxqmDsndy:outputs:sources": {
+      "isArray": true,
+      "label": "Sources",
+      "type": "target"
+    },
+    "aY3joPxrxqmDsndy:outputs:targets": {
+      "isArray": true,
+      "label": "Targets",
+      "type": "target"
+    },
+    "aY3joPxrxqmDsndy:outputs:item": {
+      "isArray": false,
+      "label": "Item",
+      "type": "item"
+    },
+    "fEDJrT4YevKG3fI8:outputs:6ThRUOhEjHw5j3uY": {
+      "isArray": false,
+      "label": "Skill",
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Share Rage",
+  "folder": "Feats",
+  "priority": 0,
+  "description": "<p>Created by @Chasarooni</p>",
+  "nodes": [
+    {
+      "id": "beccFnok0wq74dfz",
+      "position": {
+        "x": 400,
+        "y": 200
+      },
+      "type": "animation-event",
+      "inputs": {
+        "name": {
+          "value": "effect:effect-share-rage"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "8wGNjyLCTh5mORDu:ins:in"
+        }
+      }
+    },
+    {
+      "type": "execute-animation",
+      "position": {
+        "x": 685.9230769230769,
+        "y": 188.4
+      },
+      "id": "8wGNjyLCTh5mORDu",
+      "inputs": {
+        "name": {
+          "value": "effect:effect-rage"
+        },
+        "actor": {
+          "connection": "beccFnok0wq74dfz:outputs:actor"
+        },
+        "sources": {
+          "connection": "beccFnok0wq74dfz:outputs:sources"
+        },
+        "targets": {
+          "connection": "beccFnok0wq74dfz:outputs:targets"
+        },
+        "item": {
+          "connection": "beccFnok0wq74dfz:outputs:item"
+        },
+        "options": {
+          "connection": "beccFnok0wq74dfz:outputs:options"
+        }
+      }
+    }
+  ],
+  "id": "LITKMb5ug2jNsJJ8"
+}

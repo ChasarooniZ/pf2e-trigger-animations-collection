@@ -2,7 +2,10 @@ import {
   askToAddNewAnimationsDialog,
   getAnimationsToAddAndUpdateFlags,
 } from "./enableNewAnimations.js";
-import { askToEnableNewTriggersDialog, getTriggersToAddAndUpdateFlags } from "./enableNewTriggers.js";
+import {
+  askToEnableNewTriggersDialog,
+  getTriggersToAddAndUpdateFlags,
+} from "./enableNewTriggers.js";
 import {
   hasImageMappingModule,
   setupTokenImageFormHooks,

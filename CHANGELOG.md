@@ -1,8 +1,12 @@
 ## Unreleased
 
+## 1.0.0
+
+_Initial release_
+
 - **Animations**
   - **New**
-    - Shared Rage (@ChasarooniZ)
+    - Blur, Identify Magic, Shared Rage (@ChasarooniZ 🥳 200th Animation )
   - **Updated**
     - Handler: Attack Roll _adds better handling for strike Rule Elements_ (@ChasarooniZ)
     - Rage _Lowered the volume_ (@ChasarooniZ)

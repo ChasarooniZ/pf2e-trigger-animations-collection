@@ -1,5 +1,5 @@
 {
-  "id": "KoIcwh7UPe8vKt3A",
+  "id": "d3hjyhbyONclPT6X",
   "name": "Treat Wounds",
   "folder": "Basic Actions",
   "priority": 0,
@@ -224,7 +224,7 @@
       "id": "UHO0vOWosIzmPSYu",
       "outs": {
         "out": {
-          "connection": "jSBEupj2A6hSEM9k:ins:in"
+          "connection": "9btPlApTYU9WMeM1:ins:in"
         }
       }
     },
@@ -486,33 +486,9 @@
       }
     },
     {
-      "type": "sound",
-      "position": {
-        "x": 1628.3476800976805,
-        "y": -15.234126984127329
-      },
-      "id": "jSBEupj2A6hSEM9k",
-      "inputs": {
-        "file": {
-          "value": "ggg-sfx.magic.primal.healing.01"
-        },
-        "name": {
-          "connection": "pc1cdVPdGGn37fZY:outputs:entry"
-        }
-      },
-      "outs": {
-        "out": {
-          "connection": "8qVbBnBZfHXoRDBn:ins:in"
-        }
-      }
-    },
-    {
       "type": "snd-location",
       "state": "atLocation",
       "inputs": {
-        "sound": {
-          "connection": "jSBEupj2A6hSEM9k:outputs:sound"
-        },
         "exitOnEmpty": {
           "value": "global"
         },
@@ -534,11 +510,11 @@
     {
       "type": "snd-flow",
       "inputs": {
-        "sound": {
-          "connection": "jSBEupj2A6hSEM9k:outputs:sound"
-        },
         "preset": {
           "value": "troveSound"
+        },
+        "sound": {
+          "connection": "9btPlApTYU9WMeM1:outputs:sound"
         }
       },
       "position": {
@@ -564,19 +540,6 @@
         "y": -53.91269841269843
       },
       "id": "3ZIWeP0aNWKV5IJA"
-    },
-    {
-      "inputs": {
-        "entry": {
-          "connection": "FoOxam4YnctoSRhv:outputs:9aZndb6OBMqFPUaM"
-        }
-      },
-      "type": "__variable_getter__",
-      "position": {
-        "x": 1516.9047619047626,
-        "y": -59.03932178932189
-      },
-      "id": "pc1cdVPdGGn37fZY"
     },
     {
       "inputs": {
@@ -708,9 +671,6 @@
       "inputs": {
         "file": {
           "value": "ggg-sfx.magic.divine.healing.01"
-        },
-        "sound": {
-          "connection": "jSBEupj2A6hSEM9k:outputs:sound"
         }
       },
       "outs": {
@@ -729,9 +689,6 @@
       "inputs": {
         "file": {
           "value": "ggg-sfx.melee.claws.strike.stab.01"
-        },
-        "sound": {
-          "connection": "jSBEupj2A6hSEM9k:outputs:sound"
         }
       },
       "outs": {
@@ -750,9 +707,6 @@
       "inputs": {
         "playIf": {
           "value": false
-        },
-        "sound": {
-          "connection": "jSBEupj2A6hSEM9k:outputs:sound"
         },
         "preset": {
           "value": "troveSound"
@@ -922,6 +876,43 @@
         "y": -225.21392496392536
       },
       "id": "yXsdhl1w35Rr6X6I"
+    },
+    {
+      "type": "ez-sound",
+      "position": {
+        "x": 1634,
+        "y": -14
+      },
+      "id": "9btPlApTYU9WMeM1",
+      "inputs": {
+        "volume": {
+          "value": 0.5
+        },
+        "file": {
+          "value": "ggg-sfx.magic.primal.healing.01"
+        },
+        "location": {
+          "connection": "FycdybWYvDpFtw1s:outputs:entry"
+        }
+      },
+      "outs": {
+        "out": {
+          "connection": "8qVbBnBZfHXoRDBn:ins:in"
+        }
+      }
+    },
+    {
+      "inputs": {
+        "entry": {
+          "connection": "Ow6unvO1Tlmue5gI:outputs:sources"
+        }
+      },
+      "type": "__variable_getter__",
+      "position": {
+        "x": 1491,
+        "y": -72
+      },
+      "id": "FycdybWYvDpFtw1s"
     }
   ],
   "variables": {
