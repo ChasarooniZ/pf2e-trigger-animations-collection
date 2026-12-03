@@ -10,6 +10,10 @@
         "label": "Enable All Animations",
         "hint": "Asks the user to enable all animations again if they for whatever reason dismissed some dialog or want to force them to be enabled again"
       },
+      "force-trigger-refresh-menu": {
+        "label": "Enable All Triggers",
+        "hint": "Asks the user to enable all triggers again if they for whatever reason dismissed some dialog or want to force them to be enabled again"
+      },
       "token-image-form": {
         "enable": {
           "name": "Enable Automatic Token Image for Forms",

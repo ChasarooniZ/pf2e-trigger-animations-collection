@@ -2,6 +2,7 @@ import {
   askToAddNewAnimationsDialog,
   getAnimationsToAddAndUpdateFlags,
 } from "./enableNewAnimations.js";
+import { askToEnableNewTriggersDialog, getTriggersToAddAndUpdateFlags } from "./enableNewTriggers.js";
 import {
   hasImageMappingModule,
   setupTokenImageFormHooks,
@@ -15,6 +16,15 @@ export function setupSettings() {
     hint: `${MODULE_ID}.module-settings.force-refresh-menu.hint`,
     icon: "fas fa-arrows-rotate",
     type: ForceEnableAllAnimations,
+    restricted: true,
+  });
+
+  game.settings.registerMenu(MODULE_ID, "force-trigger-refresh-menu", {
+    name: "",
+    label: `${MODULE_ID}.module-settings.force-trigger-refresh-menu.label`,
+    hint: `${MODULE_ID}.module-settings.force-trigger-refresh-menu.hint`,
+    icon: "fas fa-arrows-rotate",
+    type: ForceEnableAllTriggers,
     restricted: true,
   });
 
@@ -74,6 +84,26 @@ class ForceEnableAllAnimations extends FormApplication {
     // await askToEnableNewTriggersDialog();
     const list = await getAnimationsToAddAndUpdateFlags();
     askToAddNewAnimationsDialog(list);
+
+    return this;
+  }
+
+  getData() {
+    return {};
+  }
+
+  _updateObject(event, formData) {}
+
+  async _render(force, options = {}) {
+    return this;
+  }
+}
+
+class ForceEnableAllTriggers extends FormApplication {
+  async render(force, options = {}) {
+    await game.settings.set(MODULE_ID, "triggers-asked-to-enable", []);
+    const list = await getTriggersToAddAndUpdateFlags();
+    await askToEnableNewTriggersDialog(list);
 
     return this;
   }

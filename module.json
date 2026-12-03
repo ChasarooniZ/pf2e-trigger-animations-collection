@@ -43,14 +43,14 @@
         "id": "trigger-engine",
         "type": "module",
         "compatibility": {
-          "minimum": "1.36.0"
+          "minimum": "1.38.0"
         }
       },
       {
         "id": "sequencer",
         "type": "module",
         "compatibility": {
-          "minimum": "4.2"
+          "minimum": "4.3.1"
         }
       }
     ],

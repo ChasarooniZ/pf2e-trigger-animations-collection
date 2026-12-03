@@ -12,7 +12,7 @@ const templates = [
   {
     id: "trove-melee-attack",
     label: "Trove: Melee Attack",
-    hint: "Effect on the source, pointed to the target compatible with Trigger Animation Trove",
+    hint: "Effect on the source, pointed to the target; compatible with Trigger Animation Trove",
     prefixes: ["attack", "damage"],
     build: (ctx) => {
       return createAnimation({ templateString: TEMPLATES.ATTACK.MELEE, ctx });
@@ -21,7 +21,7 @@ const templates = [
   {
     id: "trove-ranged-attack",
     label: "Trove: Ranged Attack",
-    hint: "Effect on the source, stretched to the target compatible with Trigger Animation Trove",
+    hint: "Effect on the source, stretched to the target; compatible with Trigger Animation Trove",
     prefixes: ["attack", "damage"],
     build: (ctx) => {
       return createAnimation({ templateString: TEMPLATES.ATTACK.RANGED, ctx });
@@ -30,7 +30,7 @@ const templates = [
   {
     id: "trove-effect-granted",
     label: "Trove: Effect Granted",
-    hint: "Effect on the source compatible with Trigger Animation Trove",
+    hint: "Effect on the source; compatible with Trigger Animation Trove",
     prefixes: ["effect"],
     build: (ctx) => {
       return createAnimation({
@@ -54,7 +54,7 @@ const templates = [
   {
     id: "trove-ontoken-source-to-target",
     label: "Trove: On-Token (Source -> Target)",
-    hint: "Effect on the source token and on all targets; compatible with Trigger Animation Trove, for cones that are too small and need to be duplicated",
+    hint: "Effect on the source token and on all targets; compatible with Trigger Animation Trove",
     prefixes: ["action", "spell"],
     build: (ctx) => {
       return createAnimation({
@@ -65,12 +65,12 @@ const templates = [
   },
   {
     id: "trove-template-burst-emanation",
-    label: "Trove: Template (Burst & Emanation)",
+    label: "Trove: Template (Burst/Cone/Emanation/Line)",
     hint: "Effect on the template compatible with Trigger Animation Trove",
     prefixes: ["template"],
     build: (ctx) => {
       return createAnimation({
-        templateString: TEMPLATES.TEMPLATES.BURST_EMANATION,
+        templateString: TEMPLATES.TEMPLATES.ALL,
         ctx,
       });
     },
@@ -82,19 +82,7 @@ const templates = [
     prefixes: ["template"],
     build: (ctx) => {
       return createAnimation({
-        templateString: TEMPLATES.TEMPLATES.CONE,
-        ctx,
-      });
-    },
-  },
-  {
-    id: "trove-template-line",
-    label: "Trove: Template (Cone & Line)",
-    hint: "Effect on the template compatible with Trigger Animation Trove",
-    prefixes: ["template"],
-    build: (ctx) => {
-      return createAnimation({
-        templateString: TEMPLATES.TEMPLATES.LINE,
+        templateString: TEMPLATES.TEMPLATES.DOUBLE_CONE,
         ctx,
       });
     },

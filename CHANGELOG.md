@@ -1,5 +1,21 @@
 ## Unreleased
 
+- **Animations**
+  - **New**
+    - Shared Rage (@ChasarooniZ)
+  - **Updated**
+    - Handler: Attack Roll _adds better handling for strike Rule Elements_ (@ChasarooniZ)
+    - Rage _Lowered the volume_ (@ChasarooniZ)
+    - Treat Wounds _Lowered the volume_ (@ChasarooniZ)
+- **New**
+  - Added a button to the settings to let you force enable all animation triggers
+- **Updated**
+  - Updated all Animation Templates to use new EZ Nodes (thanks Vauxs)
+  - `Animation Templates` for Templates have been consolidated down to `Template (Burst/Cone/Emanation/Line)` and `Template (Double Cone)`
+  - Bumped minimum `Sequencer` version to `4.3.1`
+  - Bumped minimum `Trigger Engine` version to `1.38.0`
+  - Bumped minimum `Trigger Animations` version to `1.0.0` 🥳
+
 ## 0.13.4
 
 - **Animations**
