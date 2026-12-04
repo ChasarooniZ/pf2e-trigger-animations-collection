@@ -60,7 +60,7 @@ The following are presets for particular sources
 
 [Click Me!](./CONTRIBUTING.md)
 
-_[Use Me to convert "Export Triggers" to individual files for a PR](https://chasarooniz.github.io/pf2e-trigger-animations-collection/)_
+_[Use Me to convert "Export Triggers" to individual files for a PR](https://chasarooniz.github.io/trigger-animations-trove/)_
 
 ## Changelog
 
