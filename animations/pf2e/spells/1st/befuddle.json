@@ -154,7 +154,7 @@
       "id": "oQtPIBlNrY0TAuoL",
       "inputs": {
         "file": {
-          "value": "ggg-sfx.magic.occult.curse.confused.01.02ggg-sfx.magic.time.slow.01"
+          "value": "ggg-sfx.magic.occult.curse.confused.01.02"
         },
         "name": {
           "connection": "mdUfkgFh5gcnju6W:outputs:entry"

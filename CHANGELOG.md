@@ -1,5 +1,9 @@
 ## Unreleased
 
+- **Animations**
+  - **Updated**
+  - (Chasarooni) Befuddle _Fixed sound file_
+
 ## 1.0.1
 
 - Changed the name to `Trigger Animations Trove`
